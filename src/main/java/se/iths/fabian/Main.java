@@ -15,7 +15,7 @@ import java.util.List;
 public class Main {
     private static final String DATABASE_NAME = "movies_db";
     private static final String COLLECTION_NAME = "movies";
-    private static final String URI = "mongodb+srv://fabber:test123@testcluster.q4lleyp.mongodb.net/?appName=testCluster";
+    private static final String URI = System.getenv("DB_CONNECTION");
 
     public static void main(String[] args) {
 
